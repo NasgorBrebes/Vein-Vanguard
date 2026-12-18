@@ -164,7 +164,7 @@ Proyek ini memiliki suite verifikasi otomatis di Unity Editor (`Tools > Vein Van
 
 | Nama | Peran |
 | :--- | :--- |
-| **Mohammad Ferry Irwansyah** | Sound Designer & Project Lead |
+| **Mohammad Ferry Irwansyah** ([LinkedIn](https://www.linkedin.com/in/mohammadferryirwansyah)) | Sound Designer & Project Lead |
 | **Christian Gideon Valent** | Programmer |
 | **Hilmi Aminuddien** | Game Designer |
 | **Syachrul Ramadhan** | 2D Artist |
